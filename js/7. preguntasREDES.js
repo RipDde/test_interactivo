@@ -1,4 +1,4 @@
-const preguntasSRI = [
+const preguntasREDES = [
   {
     enunciado: "¿XXX?",
     opciones: [
