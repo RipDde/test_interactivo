@@ -145,5 +145,6 @@ const preguntasIPE = [
     explicacion: "La correcta es El portal europeo de empleo, con ofertas de los países del Espacio Económico Europeo porque EURES (European Employment Services) es una red europea de cooperación para facilitar la movilidad laboral. Permite consultar ofertas de empleo, obtener información sobre las condiciones de vida y trabajo y acceder a servicios de orientación para buscar empleo en otros países europeos. También incluye Suiza."
 },
 
+//hasta la 24 incluída
 
 ];
