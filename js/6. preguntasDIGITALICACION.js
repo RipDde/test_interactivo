@@ -1,4 +1,4 @@
-const preguntasDIGITALICACION = [
+const preguntasDIGITALIZACION = [
     // Unidad 1
     {
     enunciado: "¿Qué tecnología impulsó la primera revolución industrial?",
@@ -443,6 +443,174 @@ const preguntasDIGITALICACION = [
     ],
     correcta: 0,
     explicacion: "La correcta es ser veraz y respaldarse en datos demostrables porque las afirmaciones ambientales utilizadas para promocionar productos o servicios deben basarse en información objetiva, verificable y suficientemente documentada. No basta con afirmar que un producto es ecológico o sostenible sin aportar pruebas. Por ejemplo, si una empresa asegura que su nueva infraestructura reduce el consumo energético un 30 %, debe disponer de mediciones que permitan demostrar esa reducción. Esto ayuda a evitar el greenwashing o blanqueo ecológico, que consiste en presentar una imagen ambiental engañosa de un producto o empresa."
+},
+{
+    enunciado: "¿Qué característica del cloud computing permite crear una máquina virtual desde una consola sin esperar una intervención manual del proveedor?",
+    opciones: ["Medición del consumo", "Acceso por red", "Autoservicio bajo demanda", "Puesta en común de recursos"],
+    correcta: 2,
+    explicacion: "La correcta es Autoservicio bajo demanda porque esta característica del cloud computing permite a los usuarios aprovisionar recursos informáticos, como máquinas virtuales, almacenamiento o servidores, de forma automática y sin necesidad de intervención humana del proveedor. Esto facilita desplegar servicios de manera rápida y autónoma."
+},
+{
+    enunciado: "Una empresa necesita aumentar la capacidad de sus servidores durante una migración y reducirla al finalizar. ¿Qué característica utiliza?",
+    opciones: ["Elasticidad", "Cautividad tecnológica", "Residencia de los datos", "Virtualización de la red"],
+    correcta: 0,
+    explicacion: "La correcta es Elasticidad porque permite aumentar o reducir los recursos informáticos en función de las necesidades de cada momento. Por ejemplo, una empresa puede contratar temporalmente más capacidad de procesamiento durante una migración y liberarla cuando termine. Esto evita mantener recursos innecesarios y permite optimizar los costes."
+},
+{
+    enunciado: "¿Qué modelo contrataría un técnico que quiere administrar el sistema operativo de una máquina virtual y publicar en ella un servidor web?",
+    opciones: ["SaaS", "PaaS", "CDN", "IaaS"],
+    correcta: 3,
+    explicacion: "La correcta es IaaS (Infrastructure as a Service) porque este modelo proporciona infraestructura virtualizada, como máquinas virtuales, redes y almacenamiento, mientras que el cliente administra el sistema operativo y las aplicaciones instaladas. Por ejemplo, el técnico puede configurar Linux e instalar Apache o Nginx para publicar un servidor web. En PaaS el proveedor gestiona también el sistema operativo y en SaaS se ofrece una aplicación lista para utilizar."
+},
+{
+    enunciado: "¿Qué servicio corresponde a PaaS?",
+    opciones: ["Una aplicación de correo lista para utilizar", "Un sistema de tickets completo en línea", "Un sistema gestor de bases de datos gestionado por el proveedor", "Una VM en la que el técnico instala el sistema operativo"],
+    correcta: 2,
+    explicacion: "La correcta es Un sistema gestor de bases de datos gestionado por el proveedor porque PaaS (Platform as a Service) proporciona una plataforma gestionada sobre la que los clientes pueden desarrollar y ejecutar aplicaciones sin administrar directamente la infraestructura ni el sistema operativo. Un servicio de bases de datos gestionado puede considerarse PaaS porque el proveedor se encarga del mantenimiento y la administración de la plataforma, mientras que el cliente gestiona sus datos y su utilización."
+},
+{
+    enunciado: "En un sistema de tickets SaaS, ¿qué tarea sigue correspondiendo al administrador del cliente?",
+    opciones: ["Actualizar el hipervisor del proveedor", "Gestionar usuarios, permisos y contenidos", "Sustituir los discos físicos del proveedor", "Instalar el sistema operativo que aloja la aplicación"],
+    correcta: 1,
+    explicacion: "La correcta es Gestionar usuarios, permisos y contenidos porque en el modelo SaaS (Software as a Service) el proveedor administra la infraestructura, el sistema operativo y la aplicación. Sin embargo, el cliente sigue siendo responsable de configurar los usuarios, asignar permisos, gestionar los contenidos y controlar los accesos dentro del servicio contratado."
+},
+{
+    enunciado: "¿Qué modelo de despliegue combina una nube de uso exclusivo con servicios de una nube pública?",
+    opciones: ["Nube híbrida", "Nube pública", "Multinube exclusivamente pública", "Nube privada"],
+    correcta: 0,
+    explicacion: "La correcta es Nube híbrida porque este modelo combina una infraestructura de nube privada, utilizada exclusivamente por una organización, con servicios de nube pública ofrecidos por proveedores externos. Esto permite mantener determinados datos o aplicaciones en un entorno privado y aprovechar la escalabilidad y los recursos de la nube pública cuando sea necesario."
+},
+{
+    enunciado: "Una empresa utiliza dos proveedores de nube pública para reducir su dependencia de uno solo. ¿Cómo se denomina esta estrategia?",
+    opciones: ["Nube híbrida necesariamente", "Nube de uso exclusivo", "Multinube", "Nube privada"],
+    correcta: 2,
+    explicacion: "La correcta es Multinube porque esta estrategia consiste en utilizar servicios de dos o más proveedores de nube, como AWS, Microsoft Azure o Google Cloud. Su objetivo puede ser reducir la dependencia de un único proveedor, mejorar la disponibilidad y aprovechar las ventajas específicas de cada plataforma. No debe confundirse con la nube híbrida, que combina infraestructuras privadas y públicas."
+},
+{
+    enunciado: "¿Qué debe tener en cuenta el administrador al elegir la región de alojamiento de un servicio?",
+    opciones: ["Solo la cantidad de máquinas virtuales disponibles", "La latencia y la ubicación de los datos, incluidas las copias y el soporte", "Únicamente el coste de la licencia", "Únicamente la velocidad de la red local"],
+    correcta: 1,
+    explicacion: "La correcta es La latencia y la ubicación de los datos, incluidas las copias y el soporte porque la región de alojamiento influye en el tiempo de respuesta de los servicios y en el lugar donde se almacenan y tratan los datos. También es importante conocer dónde se guardan las copias de seguridad y desde dónde puede acceder el personal de soporte, especialmente para cumplir los requisitos de protección de datos y residencia de la información."
+},
+{
+    enunciado: "¿Qué función de la nube se estaría usando cuando se comparte un documento con un esquema de red estableciendo permisos diferentes para cada cliente?",
+    opciones: ["Distribución de contenido público mediante CDN", "Alojamiento de servidores de aplicaciones", "Procesamiento masivo de métricas", "Intercambio de información"],
+    correcta: 3,
+    explicacion: "La correcta es Intercambio de información porque los servicios en la nube permiten almacenar y compartir documentos, esquemas de red y procedimientos entre diferentes usuarios u organizaciones. Mediante permisos y controles de acceso, el administrador puede determinar qué información puede consultar o modificar cada cliente, garantizando que solamente acceda a los recursos autorizados."
+},
+{
+    enunciado: "¿Qué función se utiliza al cruzar el histórico de tickets con las métricas de rendimiento de todos los servidores?",
+    opciones: ["Intercambio de documentos", "Gestión de permisos de carpetas", "Procesamiento de datos", "Distribución de archivos estáticos"],
+    correcta: 2,
+    explicacion: "La correcta es Procesamiento de datos porque analizar conjuntamente el historial de incidencias y las métricas de rendimiento de los servidores permite identificar patrones, detectar problemas recurrentes y obtener información útil para tomar decisiones. La nube proporciona recursos de procesamiento para analizar grandes cantidades de datos y mejorar la gestión de los sistemas."
+},
+{
+    enunciado: "¿Cuál es la finalidad principal de una CDN en el portal web de un cliente con visitantes de distintas regiones?",
+    opciones: ["Aumentar el número de peticiones que llegan al origen", "Servir recursos desde nodos cercanos y reducir la carga del origen", "Administrar las cuentas de los técnicos", "Sustituir la base de datos por una copia local"],
+    correcta: 1,
+    explicacion: "La correcta es Servir recursos desde nodos cercanos y reducir la carga del origen porque una CDN (Content Delivery Network) es una red de servidores distribuidos geográficamente que almacena copias de contenidos web, como imágenes, vídeos y archivos estáticos. Cuando un usuario accede a una página, la CDN puede entregar esos recursos desde un servidor cercano, reduciendo la latencia y las peticiones al servidor de origen."
+},
+{
+    enunciado: "Cuando un nodo CDN dispone de una copia válida de una imagen solicitada, ¿qué ocurre normalmente?",
+    opciones: ["El nodo entrega la copia sin solicitarla de nuevo al origen", "El navegador debe conectarse directamente al origen", "El nodo elimina la copia antes de servirla", "El nodo solicita la imagen al origen en cada petición"],
+    correcta: 0,
+    explicacion: "La correcta es El nodo entrega la copia sin solicitarla de nuevo al origen porque una CDN utiliza mecanismos de caché para almacenar temporalmente los recursos solicitados. Si el nodo dispone de una copia válida de la imagen, puede enviarla directamente al usuario sin consultar nuevamente al servidor de origen. Esto se conoce como cache hit y permite reducir la latencia, el consumo de ancho de banda y la carga del servidor principal."
+},
+{
+    enunciado: "Se cambia el logotipo de un portal, pero la CDN sigue entregando la imagen anterior porque su TTL no ha vencido. ¿Qué acción permite actualizar la copia?",
+    opciones: ["Cambiar los permisos de los técnicos", "Ampliar el TTL de la imagen antigua", "Purgar la caché del recurso", "Aumentar las licencias del servidor"],
+    correcta: 2,
+    explicacion: "La correcta es Purgar la caché del recurso porque una CDN almacena copias temporales de los contenidos durante un tiempo determinado por el TTL (Time To Live). Si se modifica una imagen antes de que expire ese tiempo, la CDN puede seguir mostrando la versión antigua. Purgar la caché invalida la copia almacenada y permite obtener la versión actualizada desde el servidor de origen."
+},
+{
+    enunciado: "Un controlador local activa la climatización del CPD al detectar sobrecalentamiento, sin esperar una respuesta del proveedor cloud. ¿Qué enfoque aplica?",
+    opciones: ["Procesamiento centralizado en la nube", "Edge computing", "Distribución mediante CDN", "Alojamiento SaaS"],
+    correcta: 1,
+    explicacion: "La correcta es Edge computing porque este modelo procesa los datos cerca del lugar donde se generan, sin depender de un servidor remoto en la nube. En este caso, el controlador local detecta el aumento de temperatura y activa inmediatamente la climatización del CPD. Esto reduce la latencia y permite responder rápidamente incluso cuando existe un problema de conectividad con la nube."
+},
+{
+    enunciado: "Un servidor de la sede reúne las lecturas de veinte sensores y las filtra antes de enviarlas a la nube. ¿Qué nivel describe mejor este caso?",
+    opciones: ["Fog computing", "Mist computing", "Cloud computing centralizado", "SaaS"],
+    correcta: 0,
+    explicacion: "La correcta es Fog computing porque este modelo utiliza dispositivos intermedios, como servidores locales o pasarelas, para recopilar, procesar y filtrar datos procedentes de múltiples sensores antes de enviarlos a la nube. De esta manera, se reduce el tráfico de red y se distribuye el procesamiento entre los dispositivos y la infraestructura cloud. A diferencia del Mist computing, el procesamiento no se realiza directamente en cada sensor."
+},
+{
+    enunciado: "¿Qué ejemplo corresponde específicamente a mist computing?",
+    opciones: ["Un CPD remoto analiza las métricas anuales", "Una pasarela agrega datos de varios sensores", "Un servidor local procesa los registros de una sede", "Un sensor detecta un umbral y genera una alerta por sí mismo"],
+    correcta: 3,
+    explicacion: "La correcta es Un sensor detecta un umbral y genera una alerta por sí mismo porque Mist computing consiste en realizar operaciones de procesamiento directamente en los dispositivos más cercanos al origen de los datos, como sensores y actuadores IoT. En este caso, el propio sensor analiza la información y toma una decisión sin depender de una pasarela, un servidor local o la nube. Fog computing, en cambio, suele utilizar dispositivos intermedios para procesar los datos."
+},
+{
+    enunciado: "Una cámara cuenta personas localmente y envía a la nube solo el número de entradas, descartando las imágenes. ¿Qué principio favorece?",
+    opciones: ["Cautividad tecnológica", "Portabilidad del proveedor", "Medición del consumo", "Minimización de datos"],
+    correcta: 3,
+    explicacion: "La correcta es Minimización de datos porque este principio, recogido en el RGPD, establece que solo deben recopilarse y tratarse los datos personales adecuados, pertinentes y necesarios para una finalidad concreta. En este caso, la cámara procesa las imágenes localmente y únicamente envía a la nube el número de personas contabilizadas, evitando transmitir imágenes que podrían permitir identificar a los usuarios y reduciendo los riesgos para su privacidad."
+},
+{
+    enunciado: "¿Qué documento establece los compromisos de disponibilidad y las compensaciones por incumplimiento de un servicio cloud?",
+    opciones: ["El registro de tickets", "El SLA", "El inventario de activos", "El informe de FinOps"],
+    correcta: 1,
+    explicacion: "La correcta es El SLA porque un Acuerdo de Nivel de Servicio (Service Level Agreement) es un documento que establece los compromisos entre el proveedor y el cliente sobre la calidad y disponibilidad del servicio. Puede incluir porcentajes de disponibilidad, tiempos de respuesta, procedimientos de soporte y compensaciones, como créditos de servicio, cuando el proveedor incumple los niveles acordados."
+},
+{
+    enunciado: "¿Qué es el vendor lock-in o cautividad tecnológica?",
+    opciones: ["La separación física de las zonas de disponibilidad", "La dificultad de migrar por depender de tecnologías de un proveedor", "La capacidad de ampliar y reducir recursos", "La obligación de medir el consumo de la infraestructura"],
+    correcta: 1,
+    explicacion: "La correcta es La dificultad de migrar por depender de tecnologías de un proveedor porque el vendor lock-in ocurre cuando una organización depende tanto de los servicios, herramientas o formatos específicos de un proveedor que cambiar a otro resulta complicado o costoso. Esta dependencia puede reducir la flexibilidad y aumentar los costes de migración. Para evitarla, pueden utilizarse estándares abiertos, tecnologías portables y estrategias multinube."
+},
+{
+    enunciado: "Una clínica encarga a Ébano la administración de sus sistemas, y Ébano contrata un proveedor cloud para alojar los datos de la clínica. ¿Cuál es la relación correcta?",
+    opciones: ["Ébano es responsable, la clínica encargada y el cloud subencargado", "La clínica es responsable, el cloud encargado y Ébano subencargado", "El cloud es responsable, Ébano encargado y la clínica subencargada", "La clínica es responsable, Ébano encargado y el cloud subencargado"],
+    correcta: 3,
+    explicacion: "La correcta es La clínica es responsable, Ébano encargado y el cloud subencargado porque, según el RGPD, el responsable del tratamiento determina para qué y cómo se tratan los datos personales. En este caso, la clínica es la responsable porque decide la finalidad del tratamiento. Ébano actúa como encargado al administrar los sistemas por cuenta de la clínica, mientras que el proveedor cloud es subencargado porque presta servicios de alojamiento contratados por Ébano para ese tratamiento."
+},
+{
+    enunciado: "¿Qué artículo del RGPD regula el contrato de encargo del tratamiento con un proveedor que trata datos por cuenta de la empresa?",
+    opciones: ["Artículo 28", "Artículo 33", "Artículo 30", "Artículo 5 exclusivamente"],
+    correcta: 0,
+    explicacion: "La correcta es Artículo 28 porque este artículo del Reglamento General de Protección de Datos (RGPD) regula las relaciones entre el responsable y el encargado del tratamiento. Establece que el tratamiento realizado por un proveedor debe estar regulado mediante un contrato u otro acto jurídico que determine sus obligaciones, las medidas de seguridad, la confidencialidad y las condiciones para recurrir a subencargados. El artículo 30 regula el registro de actividades y el 33 la notificación de violaciones de seguridad de datos personales."
+},
+{
+    enunciado: "Si un servicio cloud implica transferir datos personales fuera del Espacio Económico Europeo, ¿qué debe comprobarse?",
+    opciones: ["Que el proveedor cobre por consumo", "Que el TTL de sus recursos sea corto", "Que exista un mecanismo válido conforme al capítulo V del RGPD", "Que el servicio sea SaaS y no IaaS"],
+    correcta: 2,
+    explicacion: "La correcta es Que exista un mecanismo válido conforme al capítulo V del RGPD porque las transferencias internacionales de datos personales fuera del Espacio Económico Europeo deben cumplir las garantías establecidas en el Reglamento General de Protección de Datos. Entre los mecanismos permitidos se encuentran las decisiones de adecuación de la Comisión Europea y las cláusulas contractuales tipo, cuando correspondan. El objetivo es garantizar que los datos personales mantengan un nivel de protección adecuado."
+},
+{
+    enunciado: "¿Qué actuación corresponde a FinOps?",
+    opciones: ["Configurar sensores para actuar localmente", "Purgar una copia de caché", "Registrar direcciones IP en una CDN", "Etiquetar recursos por cliente y revisar periódicamente la factura cloud"],
+    correcta: 3,
+    explicacion: "La correcta es Etiquetar recursos por cliente y revisar periódicamente la factura cloud porque FinOps es una metodología de gestión financiera de los servicios en la nube que busca controlar y optimizar los costes. Etiquetar recursos permite identificar qué cliente, departamento o proyecto genera cada gasto, mientras que revisar las facturas facilita detectar recursos infrautilizados, consumos innecesarios y oportunidades de ahorro."
+},
+{
+    enunciado: "¿Qué mide el PUE de un centro de datos?",
+    opciones: ["Energía renovable dividida por energía total", "Energía total del centro dividida por energía de los equipos TI", "Coste energético por número de usuarios", "Energía de los equipos TI dividida por energía total"],
+    correcta: 1,
+    explicacion: "La correcta es Energía total del centro dividida por energía de los equipos TI porque el PUE (Power Usage Effectiveness) es un indicador que mide la eficiencia energética de un centro de datos. Se calcula dividiendo la energía total consumida por el CPD entre la energía utilizada por los equipos informáticos. Cuanto más próximo a 1 sea el PUE, mayor será la eficiencia energética, ya que significará que se consume menos energía adicional en refrigeración y otros sistemas auxiliares."
+},
+{
+    enunciado: "¿Qué medida permite comprobar que una copia de seguridad cloud sirve realmente para recuperar un servicio?",
+    opciones: ["Revisar solamente el importe de la factura", "Mantener la copia sin probarla hasta que haya una caída", "Aumentar el número de usuarios del servicio", "Realizar una prueba de restauración"],
+    correcta: 3,
+    explicacion: "La correcta es Realizar una prueba de restauración porque la existencia de una copia de seguridad no garantiza que los datos y servicios puedan recuperarse correctamente. Es necesario realizar restauraciones periódicas en un entorno de prueba y verificar que los archivos, aplicaciones y configuraciones funcionan. Esto permite detectar errores antes de que ocurra una incidencia real."
+},
+{
+    enunciado: "¿Qué debe conservar la empresa para poder migrar los datos si falla su proveedor?",
+    opciones: ["Exportaciones periódicas en formatos abiertos bajo su control", "Únicamente el contrato de nivel de servicio", "Solo los enlaces a los archivos del proveedor", "Únicamente el inventario de las licencias"],
+    correcta: 0,
+    explicacion: "La correcta es Exportaciones periódicas en formatos abiertos bajo su control porque disponer de copias de los datos en formatos abiertos y accesibles facilita su recuperación y traslado a otro proveedor. Esta medida reduce la cautividad tecnológica (vendor lock-in) y permite mantener la continuidad del negocio si el proveedor cloud deja de prestar servicio, sufre una avería o se decide cambiar de plataforma."
+},
+{
+    enunciado: "¿Qué norma citada en la unidad refuerza el cambio de proveedor de servicios de tratamiento de datos y la recuperación de la información?",
+    opciones: ["Artículo 33 del RGPD", "Artículo 30 del RGPD", "Reglamento (UE) 2023/2854, Reglamento de Datos", "Artículo 33 de la LOPDGDD"],
+    correcta: 2,
+    explicacion: "La correcta es Reglamento (UE) 2023/2854, Reglamento de Datos porque esta normativa europea, conocida como Data Act, establece medidas para facilitar el cambio entre proveedores de servicios de tratamiento de datos, incluidos determinados servicios cloud. Busca reducir las barreras técnicas y contractuales que dificultan las migraciones, mejorar la portabilidad de los datos y evitar la dependencia excesiva de un único proveedor."
+},
+{
+    enunciado: "Según el ejemplo de Ébano, ¿por qué puede resultar rentable contratar nube cuando la carga de trabajo es variable?",
+    opciones: ["Porque las facturas cloud son siempre inferiores", "Porque la infraestructura propia no tiene costes fijos", "Porque el proveedor garantiza un consumo idéntico cada mes", "Porque se contrata capacidad según la demanda sin mantener el máximo todo el año"],
+    correcta: 3,
+    explicacion: "La correcta es Porque se contrata capacidad según la demanda sin mantener el máximo todo el año porque el cloud computing permite aumentar o reducir los recursos contratados según las necesidades de cada momento, gracias a su elasticidad. Esto evita tener que comprar y mantener durante todo el año una infraestructura dimensionada para los picos máximos de trabajo. Sin embargo, el ahorro dependerá del consumo real y de una correcta gestión de los costes."
 },
 
 
